@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário</title>
+    <style>
+        input {
+            padding: 0px;
+            margin: 20px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Exemplo de Formulário</h1>
+    <form action="cadastro.php" method="post" autocomplete="on"></form>
+    <div> <!-- Tags utilizadas nesse capítulo <select> <option> <optgroup> <input type="text"> <datalist> <textarea> -->
+        <label for="iest"></label>
+        <select name="estado" id="iest">
+
+            <option value="" selected>--- Escolha ---</option>
+            <optgroup label="Região Sudeste">
+                <option value="MG">Minas Gerais</option>
+                <option value="RJ">Rio de Janeiro</option>
+                <option value="ES">Espirito Santo</option>
+                <option value="SP">São Paulo</option>
+            </optgroup>
+
+            <optgroup label="Regão Centro-Oeste">
+                <option value="MS">Mato Grosso do Sul</option>
+                <option value="MT">Mato Grosso</option>
+                <option value="GO">Goias</option>
+                <option value="DF">Distrito Federal</option>
+            </optgroupe>
+
+            <optgroup label="Região Sul">
+                <option value="PR">Paraná</option>
+                <option value="SC">Santa Catarina</option>
+                <option value="RS">Rio Grande do Sul</option>
+            </optgroup>
+        </select>
+    </div>
+    <div>
+        <label for="iprof">Profissões: </label>
+        <input type="text" name="prof" id="iprof" list="lstprof">
+        <datalist id="lstprof"> <!-- Há duas opções de deixar na lista que irá aparecer na caixa (Com a tag value="DEV" e após o nome da profissão) ou somente com o nome da profissão diretamente (Desenvolvedor)-->
+            <option>Administrador</option>
+            <option>Contador</option>
+            <option value="DEV">Desenvolvedor</option>
+            <option value="PROF">Professor</option>
+            <option value="POL">Policial</option>
+            <option value="DEN">Dentista</option>
+        </datalist>
+    </div>
+    <div> <!-- Sempre que usar a Tag <textarea> é necessário usar o method="Post"-->
+        <label for="imsg">Mensagem:</label><br>
+        <textarea name="msg" id="imsg" cols="60" rows="10"></textarea>
+    </div>
+    <div>
+        <input type="submit" value="Enviar">
+        <input type="reset" value="Limpar">
+    </div>
+    
+</body>
+</html>
